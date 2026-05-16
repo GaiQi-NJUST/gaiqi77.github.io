@@ -1,0 +1,140 @@
+/* ===== About Page ===== */
+.about-page .page {
+  padding-top: 100px;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-profile {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-bottom: 48px;
+}
+
+.about-avatar {
+  flex-shrink: 0;
+}
+
+.about-avatar img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 4px solid #fff;
+}
+
+.about-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.about-info .about-role {
+  font-size: 1rem;
+  color: #0078d4;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.about-info .about-bio {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.about-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.about-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.about-links .github-link {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.about-links .github-link:hover {
+  background: #0078d4;
+}
+
+/* ===== About Details ===== */
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.about-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.about-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e8f0fe;
+}
+
+.about-section ul li {
+  padding: 6px 0;
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-section ul li::before {
+  content: '▸';
+  color: #0078d4;
+  font-weight: bold;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .about-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-info .about-tags {
+    justify-content: center;
+  }
+
+  .about-info .about-links {
+    justify-content: center;
+  }
+
+  .about-details {
+    grid-template-columns: 1fr;
+  }
+}
